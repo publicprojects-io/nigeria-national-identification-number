@@ -1,0 +1,31 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.NigeriaNationalIdentificationNumber", "src\PublicProjects.NigeriaNationalIdentificationNumber\PublicProjects.NigeriaNationalIdentificationNumber.csproj", "{6DA5F099-9F80-5A3E-A3F9-561994336CF7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.NigeriaNationalIdentificationNumber.Tests", "tests\PublicProjects.NigeriaNationalIdentificationNumber.Tests\PublicProjects.NigeriaNationalIdentificationNumber.Tests.csproj", "{A6425DB6-F664-5C8D-944A-22077FDC17D6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6DA5F099-9F80-5A3E-A3F9-561994336CF7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6DA5F099-9F80-5A3E-A3F9-561994336CF7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6DA5F099-9F80-5A3E-A3F9-561994336CF7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6DA5F099-9F80-5A3E-A3F9-561994336CF7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A6425DB6-F664-5C8D-944A-22077FDC17D6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A6425DB6-F664-5C8D-944A-22077FDC17D6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A6425DB6-F664-5C8D-944A-22077FDC17D6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A6425DB6-F664-5C8D-944A-22077FDC17D6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6B850079-1447-5F1B-8C1A-E1016FBC17DF}
+	EndGlobalSection
+EndGlobal
