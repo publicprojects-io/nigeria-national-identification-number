@@ -1,7 +1,7 @@
 ---
 title: "Identifier: National Identification Number (NIN) (Nigeria)"
 identifier: nigeria-national-identification-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

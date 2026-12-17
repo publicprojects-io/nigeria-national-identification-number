@@ -1,7 +1,7 @@
 defmodule PublicProjects.NigeriaNationalIdentificationNumber.MixProject do
   use Mix.Project
 
-  @version "0.1.0"
+  @version "0.1.1"
   @source_url "https://github.com/publicprojects-io/nigeria-national-identification-number"
   @package_url "https://github.com/publicprojects-io/nigeria-national-identification-number/tree/main/implementations/elixir"
 

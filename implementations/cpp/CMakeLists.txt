@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(nigeria_national_identification_number
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the National Identification Number (NIN) of Nigeria"
   HOMEPAGE_URL "https://github.com/publicprojects-io/nigeria-national-identification-number/tree/main/implementations/cpp"
   LANGUAGES CXX)

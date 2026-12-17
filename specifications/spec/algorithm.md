@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: National Identification Number (NIN) (Nigeria)"
 identifier: nigeria-national-identification-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -123,5 +123,5 @@ function check_digits(s, lengths):
 
 ## Source
 
-The reference implementation is section `nigeria-national-identification-number` of `generator/defs/nigeria-national-identification-number/defs/rust.rs` in the Rust
+The reference implementation is section `nigeria-national-identification-number` of `nigeria-national-identification-number/defs/rust.rs` in the Rust
 generator, emitted as the crate [`nigeria-national-identification-number`](https://github.com/publicprojects-io/nigeria-national-identification-number/tree/main/implementations/rust).

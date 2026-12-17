@@ -1,7 +1,7 @@
 ---
 title: "Specification: National Identification Number (NIN) (Nigeria)"
 identifier: nigeria-national-identification-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | National Identification Number (NIN) |
 | Country | Nigeria, ISO 3166 code `NG` |
 | Slug | `nigeria-national-identification-number` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`nigeria-national-identification-number`](https://github.com/publicprojects-io/nigeria-national-identification-number/tree/main/implementations/rust) (Rust) |
 
