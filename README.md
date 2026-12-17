@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/nigeria-national-identification-number-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/nigeria-national-identification-number-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/nigeria-national-identification-number-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [National Identity Management Commission](https://en.wikipedia.org/wiki/National_Identity_Management_Commission)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`nigeria-national-identification-number-c`](nigeria-national-identification-number-c/) | [README](nigeria-national-identification-number-c/README.md) | [spec](nigeria-national-identification-number-c/spec/index.md) |
-| C++ | [`nigeria-national-identification-number-cpp`](nigeria-national-identification-number-cpp/) | [README](nigeria-national-identification-number-cpp/README.md) | [spec](nigeria-national-identification-number-cpp/spec/index.md) |
-| C# | [`nigeria-national-identification-number-csharp`](nigeria-national-identification-number-csharp/) | [README](nigeria-national-identification-number-csharp/README.md) | [spec](nigeria-national-identification-number-csharp/spec/index.md) |
-| Elixir | [`nigeria-national-identification-number-elixir`](nigeria-national-identification-number-elixir/) | [README](nigeria-national-identification-number-elixir/README.md) | [spec](nigeria-national-identification-number-elixir/spec/index.md) |
-| Go | [`nigeria-national-identification-number-go`](nigeria-national-identification-number-go/) | [README](nigeria-national-identification-number-go/README.md) | [spec](nigeria-national-identification-number-go/spec/index.md) |
-| Java | [`nigeria-national-identification-number-java`](nigeria-national-identification-number-java/) | [README](nigeria-national-identification-number-java/README.md) | [spec](nigeria-national-identification-number-java/spec/index.md) |
-| JavaScript | [`nigeria-national-identification-number-javascript`](nigeria-national-identification-number-javascript/) | [README](nigeria-national-identification-number-javascript/README.md) | [spec](nigeria-national-identification-number-javascript/spec/index.md) |
-| Kotlin | [`nigeria-national-identification-number-kotlin`](nigeria-national-identification-number-kotlin/) | [README](nigeria-national-identification-number-kotlin/README.md) | [spec](nigeria-national-identification-number-kotlin/spec/index.md) |
-| PHP | [`nigeria-national-identification-number-php`](nigeria-national-identification-number-php/) | [README](nigeria-national-identification-number-php/README.md) | [spec](nigeria-national-identification-number-php/spec/index.md) |
-| Python | [`nigeria-national-identification-number-python`](nigeria-national-identification-number-python/) | [README](nigeria-national-identification-number-python/README.md) | [spec](nigeria-national-identification-number-python/spec/index.md) |
-| Ruby | [`nigeria-national-identification-number-ruby`](nigeria-national-identification-number-ruby/) | [README](nigeria-national-identification-number-ruby/README.md) | [spec](nigeria-national-identification-number-ruby/spec/index.md) |
-| Rust | [`nigeria-national-identification-number-rust`](nigeria-national-identification-number-rust/) | [README](nigeria-national-identification-number-rust/README.md) | [spec](nigeria-national-identification-number-rust/spec/index.md) |
-| Swift | [`nigeria-national-identification-number-swift`](nigeria-national-identification-number-swift/) | [README](nigeria-national-identification-number-swift/README.md) | [spec](nigeria-national-identification-number-swift/spec/index.md) |
-| TypeScript | [`nigeria-national-identification-number-typescript`](nigeria-national-identification-number-typescript/) | [README](nigeria-national-identification-number-typescript/README.md) | [spec](nigeria-national-identification-number-typescript/spec/index.md) |
-| Zig | [`nigeria-national-identification-number-zig`](nigeria-national-identification-number-zig/) | [README](nigeria-national-identification-number-zig/README.md) | [spec](nigeria-national-identification-number-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/nigeria-national-identification-number`](https://github.com/publicprojects-io/nigeria-national-identification-number),
+administered by the `publicprojects-io/nigeria-national-identification-number-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

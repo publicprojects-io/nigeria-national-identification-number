@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "nigeria-national-identification-number"
+crate = "nigeria-national-identification-number"
+owner_team = "publicprojects-io/nigeria-national-identification-number-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "Nigeria"
+name_en = "Nigeria"
+iso = "NG"
+
+[identifier]
+name = "National Identification Number (NIN)"
+name_en = "National Identification Number (NIN)"
+reference_title = "National Identity Management Commission"
+reference_url = "https://en.wikipedia.org/wiki/National_Identity_Management_Commission"
+description = "Eleven digits issued by the National Identity Management Commission (NIMC). No check-digit algorithm is published, so only the length and digits can be checked."
+where_found = "Shown on the NIN slip and in the NIMC mobile app, and asked for when registering a SIM card, opening a bank account or applying for a passport."
+format = "Eleven digits issued by the National Identity Management Commission (NIMC). No check-digit algorithm is published, so only the length and digits can be checked."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "open"
+detail = "no validator yet (tasks.md P43-T3)"
